@@ -11,4 +11,4 @@
 * User can **delete** the notebook
 
 ## (BONUS) Search Notebooks
-User can search the notes/notebooks
+* User can search the notes/notebooks
