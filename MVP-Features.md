@@ -10,5 +10,12 @@
 * User can **edit** the notebook (bonus)
 * User can **delete** the notebook
 
+## Tags
+* User can **create** the tags
+* User can **read** the list of tags
+* User can **edit** the tags
+* User can **delete** the tags
+* If clicked on a tag, user can read the list of notes that have same tag  
+
 ## (BONUS) Search Notebooks
 * User can search the notes/notebooks
