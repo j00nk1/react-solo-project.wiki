@@ -55,7 +55,8 @@ A user can
 A user can
 
 - read the selected notebook's note list
-- see the edit/delete notebook buttons on their custom notebooks
+- see the delete notebook button on their custom notebooks
+- If clicked on the delete button, alert will appear and confirm the deletion (all the notes in the notebook will be deleted as well)
 
 
 ## Note Creation Page
@@ -68,3 +69,4 @@ A user can
 `/users/:userId/notebooks/:notebookId/notes/:noteId`
 
 - A user can click on a note from the list and read/edit/delete the note
+- If clicked on the delete button, alert will appear and confirm the deletion
