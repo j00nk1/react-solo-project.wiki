@@ -1,23 +1,71 @@
 ## Landing Page
 `/`
-- All users can click on login or signup button from this page
+- All users can see and click on login or signup button from this page
+
 
 ## Signup Page
 `/signup`
 - An unregistered user can create an account 
-- If a user already has an account, he/she can click on 'login' link to go to login page
+- A registered user can click on 'login' link to go to login page
+- When an account created, a main notebook will be created
+
 
 ## Login Page
 `/login`
 - A registered user can login
-- If a user doesn't have an account, he/she can click on 'signup' link to go to signup page
+- An unregistered user can click on 'signup' link to go to signup page
+
+
 
 ---
-**Anonymous users cannot visit following pages**
+**\*Only registered users can visit the following pages**
+**\*A registered users can only see his/her notes/notebooks**
+
+
 ## User's Home Page
 `/users/:userId`
-A logged in user can 
-- see the list of notes (sorted by the most recently created/edited)
-- see the logout button in the header
-- see the note when clicked on one of the notes from the list
-- 
+
+A user can 
+- see welcome message and a few of the recently created notes list in the main block
+
+**Navbar(header) & sidebar**
+- A user can see the navigation bar and sidebar to navigate from any pages
+- The navbar has the logo with a link of the user's home page and a dropdown icon that has a logout button
+- The sidebar has a + icon to create a note, search icon, note icon, and notebook icon
+
+
+## Notebook List Page
+`/users/:userId/notebooks/`
+
+**Every user has a main notebook which is NOT removable**
+
+A user can
+- read and click on the list of notebooks
+- see and click on the create notebook button/icon
+
+
+## Notebook Creation Page(or modal)
+`/users/:userId/notebooks/new`
+
+A user can create a note and save/cancel the creation
+
+
+## Notebook's Note List Page
+`/users/:userId/notebooks/:notebookId`
+
+A user can
+
+- read the selected notebook's note list
+- see the edit/delete notebook buttons on their custom notebooks
+
+
+## Note Creation Page
+`/users/:userId/notebooks/:notebookId/notes/new`
+
+A user can create a note and save/cancel the creation
+
+
+## User's Note's Page
+`/users/:userId/notebooks/:notebookId/notes/:noteId`
+
+A user can click on a note from the list and read/edit/delete the note
