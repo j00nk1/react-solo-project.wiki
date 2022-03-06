@@ -47,6 +47,7 @@ A user can
 `/users/:userId/notebooks/new`
 
 - A user can create a note and save/cancel the creation
+- After the creation, it will redirect to `/users/:userId/notebooks/:notebookId`
 
 
 ## Notebook's Note List Page
@@ -56,13 +57,15 @@ A user can
 
 - read the selected notebook's note list
 - see the delete notebook button on their custom notebooks
-- If clicked on the delete button, alert will appear and confirm the deletion (all the notes in the notebook will be deleted as well)
 
+- If clicked on the delete button, alert will appear and confirm the deletion (all the notes in the notebook will be deleted as well)
+- After the deletion, it will redirect to `/users/:userId/notebooks/`
 
 ## Note Creation Page
 `/users/:userId/notebooks/:notebookId/notes/new`
 
 - A user can create a note and save/cancel the creation
+- After the creation, it will redirect to `/users/:userId/notebooks/:notebookId/notes/:noteId`
 
 
 ## User's Note's Page
@@ -70,3 +73,4 @@ A user can
 
 - A user can click on a note from the list and read/edit/delete the note
 - If clicked on the delete button, alert will appear and confirm the deletion
+- After the deletion, it will redirect to `/users/:userId/notebooks/:notebookId/notes/`
