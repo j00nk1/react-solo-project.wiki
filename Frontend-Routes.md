@@ -38,9 +38,9 @@
 
 **Every user has a main notebook which is NOT removable**
 
-A user can
-- read and click on the list of notebooks
-- see and click on the create notebook button/icon
+
+- A user can read and click on the list of notebooks
+- A user can see and click on the create notebook button/icon
 
 
 ## Notebook Creation Page(or modal)
@@ -53,11 +53,9 @@ A user can
 ## Notebook's Note List Page
 `/users/:userId/notebooks/:notebookId`
 
-A user can
 
-- read the selected notebook's note list
-- see the delete notebook button on their custom notebooks
-
+- A user can read the selected notebook's note list
+- A user can see the delete notebook button on their custom notebooks
 - If clicked on the delete button, alert will appear and confirm the deletion (all the notes in the notebook will be deleted as well)
 - After the deletion, it will redirect to `/users/:userId/notebooks/`
 
