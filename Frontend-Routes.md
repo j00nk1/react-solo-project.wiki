@@ -19,6 +19,7 @@
 
 ---
 **\*Only registered users can visit the following pages**
+
 **\*A registered users can only see his/her notes/notebooks**
 
 
