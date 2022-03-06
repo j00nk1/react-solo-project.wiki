@@ -25,8 +25,7 @@
 ## User's Home Page
 `/users/:userId`
 
-A user can 
-- see welcome message and a few of the recently created notes list in the main block
+- A user can see welcome message and a few of the recently created notes list in the main block
 
 **Navbar(header) & sidebar**
 - A user can see the navigation bar and sidebar to navigate from any pages
@@ -47,7 +46,7 @@ A user can
 ## Notebook Creation Page(or modal)
 `/users/:userId/notebooks/new`
 
-A user can create a note and save/cancel the creation
+- A user can create a note and save/cancel the creation
 
 
 ## Notebook's Note List Page
@@ -62,10 +61,10 @@ A user can
 ## Note Creation Page
 `/users/:userId/notebooks/:notebookId/notes/new`
 
-A user can create a note and save/cancel the creation
+- A user can create a note and save/cancel the creation
 
 
 ## User's Note's Page
 `/users/:userId/notebooks/:notebookId/notes/:noteId`
 
-A user can click on a note from the list and read/edit/delete the note
+- A user can click on a note from the list and read/edit/delete the note
