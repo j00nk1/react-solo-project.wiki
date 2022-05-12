@@ -10,7 +10,7 @@
 * User can **edit** the notebook (bonus)
 * User can **delete** the notebook
 
-## Tags
+## (BONUS) Tags
 * User can **create** the tags
 * User can **read** the list of tags
 * User can **edit** the tags
